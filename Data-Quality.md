@@ -37,7 +37,7 @@ Non-quality also generates complaints from customers since the company is unable
 
 The non-quality also influences the image of the company which generates many impacts on the customers: a downward pressure on the prices by the customer, a need to make commercial gestures or even the loss outright. client.
 
-## LES CRITÈRES DE LA DATA QUALITY
+## DATA QUALITY CRITERIA
 
 Data Quality refers to the ability of the intrinsic characteristics of data to meet internal (management, decision-making) and external (regulations) requirements of the organization.
 
